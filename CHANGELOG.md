@@ -3,6 +3,12 @@
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.1.2] - 2026-12-30
+
+### 变更
+
+- **sdist 改用 POSIX pax tar 格式**：`[build-system]` 由 `uv_build>=0.11.8,<0.13` 升到 `uv_build>=0.14.0,<0.15`（uv 0.13+ 的 tar-codec 写 pax tar 头，PyPI 已弃用 GNU tar 头）。
+
 ## [0.1.1] - 2026-10-11
 
 ### 新增
@@ -52,5 +58,6 @@
 - 「功能」是裸词，群里聊到这两个字也会触发菜单（裸词触发生态的共同代价）。
 - 出图需要宿主装 htmlkit + 中文字体；没装走纯文本。
 
+[0.1.2]: https://github.com/xinvxueyuan/nonebot-plugin-info/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/xinvxueyuan/nonebot-plugin-info/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/xinvxueyuan/nonebot-plugin-info/releases/tag/v0.1.0
